@@ -1,0 +1,48 @@
+{% extends 'index.html' %}
+
+{% block title %}Testimonials - Social Voice{% endblock %}
+
+{% block content %}
+<!-- Promo Area Start -->
+<section class="promo-area" data-stellar-background-ratio="0.5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="promo-wrap">
+                    <h1 class="promo-title">Testimonials</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Promo Area End -->
+
+<main class="main-content testimonial-page">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-sm-12">
+                <div class="single-testimonial">
+                    <div class="s-thumb">
+                        <img src="{{ url_for('static', filename='images/team/tm1.jpg') }}" alt="">
+                    </div>
+                    <div class="s-details">
+                        <h3>Richar Hally<span class="status">CEO, Help</span></h3>
+                        <p>Help fugit molestias quas enim dignissimos ad cupiditate sapiente facere praesentium.fugit molestias quas enim dignissimos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-sm-12">
+                <div class="single-testimonial">
+                    <div class="s-thumb">
+                        <img src="{{ url_for('static', filename='images/team/tm2.jpg') }}" alt="">
+                    </div>
+                    <div class="s-details">
+                        <h3>Richar Hally<span class="status">CEO, Help</span></h3>
+                        <p>Help fugit molestias quas enim dignissimos ad cupiditate sapiente facere praesentium.fugit molestias quas enim dignissimos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}

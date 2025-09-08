@@ -1,0 +1,117 @@
+{% extends 'index.html' %}
+
+{% block title %}Contact Us - Social Voice{% endblock %}
+
+{% block content %}
+<!-- Promo Area Start -->
+<section class="promo-area" data-stellar-background-ratio="0.5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="promo-wrap">
+                    <h1 class="promo-title"><span>Contact</span> Us</h1>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Promo Area End -->
+<!-- Main Area Start -->
+<main class="main-content contact-page">
+    <div class="container">
+        <div class="contact-us text-center">
+            <h2 class="section-title mb-2">Contact us</h2>
+            <p>Got questions or ideas? Reach out, let's make a difference together.</p>
+        </div>
+        <div class="row mt-4">
+            <!-- Contact Info -->
+            <div class="col-lg-4 col-sm-5">
+                <div class="c-info-wrap bg-light shadow-sm rounded-2">
+                    <h3 class="contact-title">Get In Touch</h3>
+                    <p>Hyderabad, India</p>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fa fa-home"></i>
+                            <span>Hyderabad, India</span>
+                        </li>
+                        <li>
+                            <i class="fa fa-phone"></i>
+                            <span><a href="tel:+918555828081">+91-8555828081</a></span>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope"></i>
+                            <span><a href="mailto:info@socialvoice.co.in">info@socialvoice.co.in</a></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Contact Form -->
+            <div class="col-lg-8 col-sm-7">
+                <div class="contact-form-wrap">
+                    <h3 class="contact-title">Send us a Message</h3>
+                    {% if success %}
+                    <div class="alert alert-success" role="alert">
+                        Thank you for your message! We'll get back to you soon.
+                    </div>
+                    {% endif %}
+                    <form action="{{ url_for('contact') }}" method="POST" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <textarea name="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="custom-btn">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<!-- Main Area End -->
+<iframe 
+class="google-map"
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7617.351622298376!2d78.45779322915593!3d17.385044099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb97322c2cda2d%3A0x2d2e0ec2ef40fdf4!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1717769911223!5m2!1sen!2sin"
+width="100%" 
+height="450" 
+style="border:0;" 
+allowfullscreen="" 
+loading="lazy" 
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+<!-- Google Map Section End -->
+<!-- Partner Area Start -->
+<section class="partner-area bg-cover section-padding" data-stellar-background-ratio="0.5" style="background-image: url('images/partner/partner-bg.jpg');">
+<div class="container">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="section-intro text-center"> 
+                <h2 class="section-title">Our <span class="color">Partners</span></h2>
+                <p>We work with trusted partners who help us make a real difference in communities. Together, we support projects in environment, education, and health.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center mt-5">
+        <div class="col-lg-12 text-center">
+            <h1 style="color: #4CAF50; font-size: 80px; font-weight: 800;">COMING SOON</h1>
+        </div>
+    </div>
+</div>
+</section>
+{% endblock %}

@@ -1,0 +1,117 @@
+{% extends 'index.html' %}
+
+{% block title %}Photo Gallery - Social Voice{% endblock %}
+
+{% block content %}
+<!-- Promo Area Start -->
+<section class="promo-area" data-stellar-background-ratio="0.5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="promo-wrap">
+                    <h1 class="promo-title">Photo Gallery</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Promo Area End -->
+
+<main class="main-content photo-gallery-page">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="filtering text-center">
+                    <span data-filter="*" class="active">All</span>
+                    <span data-filter=".health">Health</span>
+                    <span data-filter=".education">Education</span>
+                    <span data-filter=".donation">Donation</span>
+                    <span data-filter=".event">Event</span>
+                </div>
+            </div>
+        </div>
+        <div class="row gallery">
+            <div class="col-lg-4 col-sm-6 grid-item health donation">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-1.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-1.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item education event">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-2.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-2.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item health donation">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-3.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-3.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item health education">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-5.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-5.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item education event">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-6.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-6.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item education event">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-7.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-7.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item health event">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-8.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-8.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 grid-item education donation">
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery/gl-9.jpg') }}" alt="">
+                    <div class="gallery-overlay">
+                        <a href="{{ url_for('static', filename='images/gallery/gl-9.jpg') }}" class="gallery-popup">
+                            <i class="fa fa-search"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}
